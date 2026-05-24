@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAKSHI DALVI - Creative Developer & CS Student</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Inter:wght@400;500;700;800&family=Caveat:wght@400;700&family=Architects+Daughter&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  </head>
+  <body class="mode-chaos">
+    <!-- Main Application Container -->
+    <div id="app-container">
+      
+      <!-- Top Navigation & Header -->
+      <header class="portfolio-header">
+        <div class="brand">
+          <a href="#home" class="logo-link">&lt; SAKSHI /&gt;</a>
+        </div>
+        <nav class="nav-links">
+          <a href="#about" class="nav-link">ABOUT</a>
+          <a href="#projects" class="nav-link">PROJECTS</a>
+          <a href="#skills" class="nav-link">SKILLS</a>
+          <a href="#experience" class="nav-link">EXPERIENCE</a>
+          <a href="#journal" class="nav-link">JOURNAL</a>
+          <a href="#contact" class="nav-link">CONTACT</a>
+        </nav>
+        <div class="mode-control">
+          <span class="mode-label">MODE:</span>
+          <div class="mode-buttons">
+            <button class="mode-btn active" data-mode="chaos">CHAOS</button>
+            <button class="mode-btn" data-mode="notebook">NOTEBOOK</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Simulated Ring Binder for Notebook Mode -->
+      <div class="binder-rings" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+      </div>
+
+      <!-- Main Page Content Area -->
+      <main class="portfolio-content">
+
+        <!-- PAGE 1: HOME (HERO) -->
+        <section id="page-home" class="portfolio-page active">
+          <div class="hero-container">
+            <!-- Central Hero Heading (Left Column on Desktop) -->
+            <div class="hero-text-block">
+              <span class="hero-tag">CS STUDENT • DEVELOPER • BUILDER</span>
+              <h1 class="hero-title" id="hero-name">SAKSHI DALVI</h1>
+              <p class="hero-subtitle">
+                I build <span class="highlight-circle">systems</span>, not just websites.
+              </p>
+              <div class="hero-actions">
+                <a href="#contact" class="brutal-btn outline">LET'S GET IN TOUCH</a>
+                <a href="https://drive.google.com/open?id=YOUR_PUBLIC_GOOGLE_DRIVE_LINK_PLACEHOLDER" target="_blank" class="brutal-btn resume-btn-hero">MY RESUME</a>
+              </div>
+
+            </div>
+
+            <!-- Scattered / Draggable Elements Wrapper (Right Column on Desktop) -->
+            <div class="scatter-elements-container" id="scatter-container">
+              
+              <!-- 1. human_behind_the_screen Card (Left Track - Top) -->
+              <div class="scatter-item index-card hero-nav-card-div" id="item-nav-about">
+                <svg class="doodle-arrow arrow-top-left" viewBox="0 0 100 60" fill="none" stroke="var(--color-ink)" stroke-width="3" stroke-linecap="round">
+                  <path d="M95,50 C70,40 50,15 15,10" />
+                  <path d="M15,10 L30,8" />
+                  <path d="M15,10 L18,25" />
+                </svg>
+                <div class="paperclip-piece" aria-hidden="true"></div>
+                <span class="card-tag">ABOUT ME</span>
+                <p class="card-title font-serif">human_behind_the_screen &amp; credentials.zip</p>
+                <div class="card-btn-wrapper">
+                  <button class="hero-nav-link-btn popup-trigger-btn">Read Blueprint →</button>
+                </div>
+              </div>
+
+              <!-- 2. things_i_can_do.js Card (Left Track - Middle) -->
+              <div class="scatter-item tech-stack-card hero-nav-card-div" id="item-nav-skills">
+                <svg class="doodle-arrow arrow-mid-left" viewBox="0 0 100 40" fill="none" stroke="var(--color-ink)" stroke-width="3" stroke-linecap="round">
+                  <path d="M95,20 C65,10 45,30 15,20" />
+                  <path d="M15,20 L30,13" />
+                  <path d="M15,20 L25,32" />
+                </svg>
+                <div class="card-header-bar">MY ABILITIES</div>
+                <div class="tech-stack-list">
+                  <p class="handwritten card-desc">things_i_can_do.js</p>
+                  <div class="card-btn-wrapper">
+                    <button class="hero-nav-link-btn popup-trigger-btn">Inspect Files →</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. PROJECTS Card (Left Track - Bottom) -->
+              <div class="scatter-item index-card hero-nav-card-div" id="item-nav-projects">
+                <svg class="doodle-arrow arrow-bot-left" viewBox="0 0 100 60" fill="none" stroke="var(--color-ink)" stroke-width="3" stroke-linecap="round">
+                  <path d="M95,10 C70,20 50,45 15,50" />
+                  <path d="M15,50 L18,35" />
+                  <path d="M15,50 L30,52" />
+                </svg>
+                <div class="paperclip-piece" aria-hidden="true"></div>
+                <span class="card-tag">PORTFOLIO</span>
+                <p class="card-title font-serif">PROJECTS</p>
+                <div class="card-btn-wrapper">
+                  <button class="hero-nav-link-btn popup-trigger-btn">View Lab →</button>
+                </div>
+              </div>
+
+              <!-- 4. HERE'S WHAT I'VE BEEN UPTO Card (Right Track - Top) -->
+              <div class="scatter-item index-card hero-nav-card-div" id="item-nav-journal">
+                <svg class="doodle-arrow arrow-top-right" viewBox="0 0 100 60" fill="none" stroke="var(--color-ink)" stroke-width="3" stroke-linecap="round">
+                  <path d="M5,50 C30,40 50,15 85,10" />
+                  <path d="M85,10 L70,8" />
+                  <path d="M85,10 L82,25" />
+                </svg>
+                <div class="paperclip-piece" aria-hidden="true"></div>
+                <span class="card-tag">JOURNAL</span>
+                <p class="card-title font-serif">HERE'S WHAT I'VE BEEN UPTO</p>
+                <div class="card-btn-wrapper">
+                  <button class="hero-nav-link-btn popup-trigger-btn">Read Logs →</button>
+                </div>
+              </div>
+
+              <!-- 5. EXPERIENCE Card (Right Track - Middle) -->
+              <div class="scatter-item tech-stack-card hero-nav-card-div" id="item-nav-experience">
+                <svg class="doodle-arrow arrow-mid-right" viewBox="0 0 100 40" fill="none" stroke="var(--color-ink)" stroke-width="3" stroke-linecap="round">
+                  <path d="M5,20 C35,10 55,30 85,20" />
+                  <path d="M85,20 L70,13" />
+                  <path d="M85,20 L75,32" />
+                </svg>
+                <div class="card-header-bar">CAREER WORK</div>
+                <div class="tech-stack-list">
+                  <p class="handwritten card-desc">EXPERIENCE</p>
+                  <div class="card-btn-wrapper">
+                    <button class="hero-nav-link-btn popup-trigger-btn">Check Timeline →</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 6. more_of_me.exe Card (Right Track - Bottom) -->
+              <div class="scatter-item index-card hero-nav-card-div" id="item-nav-contact">
+                <svg class="doodle-arrow arrow-bot-right" viewBox="0 0 100 60" fill="none" stroke="var(--color-ink)" stroke-width="3" stroke-linecap="round">
+                  <path d="M5,10 C30,20 50,45 85,50" />
+                  <path d="M85,50 L82,35" />
+                  <path d="M85,50 L70,52" />
+                </svg>
+                <div class="paperclip-piece" aria-hidden="true"></div>
+                <span class="card-tag">X, GIT GITHUB, LINKEDLN</span>
+                <p class="card-title font-serif">more_of_me.exe</p>
+                <div class="card-btn-wrapper">
+                  <button class="hero-nav-link-btn popup-trigger-btn">Execute File →</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 2: ABOUT -->
+        <section id="page-about" class="portfolio-page">
+          <a href="#home" class="brutal-btn back-to-home-btn">← BACK TO HOME</a>
+          <div class="about-container grid-layout">
+            
+            <div class="brutal-card about-main">
+              <div class="card-header">ABOUT ME</div>
+              <div class="card-body">
+                <p class="highlight-text">
+                  I'm a Computer Science student who enjoys building interactive and creative web experiences. I like mixing logic with design to create things that actually feel alive.
+                </p>
+                <p>
+                  Currently studying at <strong>Fergusson College, Pune</strong> and building my skills in development. Most of my learning comes from hands-on projects and experimentation. I focus more on building than just theory.
+                </p>
+                <p class="handwritten-insert">
+                  Always learning, always experimenting, and always growing. Let's build something amazing together!
+                </p>
+                
+                <!-- Mindset & Personality Sub-block -->
+                <div class="about-mindset-inline">
+                  <h3 class="mindset-inline-title">MINDSET & PERSONALITY</h3>
+                  <div class="mindset-grid-inline">
+                    <div class="mindset-item-inline">
+                      <h4>Curious</h4>
+                      <p>I like exploring new tools and technologies all the time. If something looks interesting, I usually try it out. Curiosity is how I learn.</p>
+                    </div>
+                    <div class="mindset-item-inline">
+                      <h4>Clean Code</h4>
+                      <p>I care about readability and structure. Good code should be easy to follow by anyone — including future me.</p>
+                    </div>
+                    <div class="mindset-item-inline">
+                      <h4>Communicative</h4>
+                      <p>I try to communicate clearly and confidently. Good communication is something I value highly.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brutal-card about-secondary">
+              <div class="card-header">EXTRA INFO</div>
+              <div class="card-body">
+                <div class="info-row">
+                  <span class="info-label">Education:</span>
+                  <span class="info-value">B.Sc. Computer Science (Fergusson College)</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">German:</span>
+                  <span class="info-value">Learning as a second language! (German) (Helps me think differently and understand new perspectives).</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">Location:</span>
+                  <span class="info-value">Pune, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificates Section Placeholder -->
+            <div class="brutal-card about-certificates">
+              <div class="card-header">CERTIFICATES & ACCOMPLISHMENTS</div>
+              <div class="card-body">
+                <div class="certificates-grid">
+                  
+                  <!-- 
+                  ========================================================================
+                  TEMPLATE: HOW TO ADD MORE CERTIFICATES
+                  ========================================================================
+                  To add a new certificate, copy the block below and paste it directly under this comment:
+                  
+                  <div class="certificate-item">
+                    <div class="cert-meta">
+                      <span class="cert-org">Issuing Organization (e.g., Google / Microsoft)</span>
+                      <span class="cert-date">Date (e.g., JUNE 2026)</span>
+                    </div>
+                    <h4 class="cert-title">Certificate Title Name</h4>
+                    <span class="cert-tag">Verification Placeholder ✦</span>
+                  </div>
+                  -->
+
+                  <div class="certificate-item">
+                    <div class="cert-meta">
+                      <span class="cert-org">Google / Coursera</span>
+                      <span class="cert-date">JUNE 2025</span>
+                    </div>
+                    <h4 class="cert-title">Google UX Design Professional Certificate</h4>
+                    <span class="cert-tag">Verification Placeholder ✦</span>
+                  </div>
+
+                  <div class="certificate-item">
+                    <div class="cert-meta">
+                      <span class="cert-org">NPTEL / IIT</span>
+                      <span class="cert-date">APRIL 2025</span>
+                    </div>
+                    <h4 class="cert-title">Advanced Data Structures & Algorithms</h4>
+                    <span class="cert-tag">Verification Placeholder ✦</span>
+                  </div>
+
+                  <div class="certificate-item">
+                    <div class="cert-meta">
+                      <span class="cert-org">freeCodeCamp</span>
+                      <span class="cert-date">JANUARY 2025</span>
+                    </div>
+                    <h4 class="cert-title">Responsive Web Design Certification</h4>
+                    <span class="cert-tag">Verification Placeholder ✦</span>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- PAGE 3: PROJECTS -->
+        <section id="page-projects" class="portfolio-page">
+          <a href="#home" class="brutal-btn back-to-home-btn">← BACK TO HOME</a>
+          <div class="projects-container">
+            <div class="section-title-block">
+              <h2 class="section-title">FEATURED PROJECTS</h2>
+              <p class="section-subtitle">Here are a few things I've built while figuring stuff out, breaking things, and making them work better!</p>
+            </div>
+            
+                        <!-- GRID CARDS SECTION (Two cards per line) -->
+            <div class="projects-grid">
+              
+              <!-- Project 1: Virtual Physics Lab -->
+              <div class="project-card-container" id="card-physics-lab">
+                <div class="flip-card-inner">
+                  
+                  <!-- FRONT -->
+                  <div class="flip-card-front featured-project-card">
+                    <div class="card-header-group">
+                      <span class="card-category-badge">FEATURED • INTERACTIVE SYSTEM</span>
+                      <h3 class="card-project-title">Virtual Physics Lab</h3>
+                      <p class="card-project-desc">A high-fidelity 2D physics engine sandbox featuring canvas-based simulation and interactive particle forces.</p>
+                    </div>
+                    <div class="card-tech-pills">
+                      <span class="card-tech-pill">Matter.js</span>
+                      <span class="card-tech-pill">React</span>
+                      <span class="card-tech-pill">Node.js</span>
+                      <span class="card-tech-pill">MongoDB</span>
+                      <span class="card-tech-pill">Express</span>
+                    </div>
+                    <span class="card-flip-hint">click to flip ↻</span>
+                  </div>
+                  
+                  <!-- BACK -->
+                  <div class="flip-card-back">
+                    <button class="card-flip-back-trigger" aria-label="Flip back">✕ flip back</button>
+                    <div class="card-header-group">
+                      <h3 class="card-back-title">Virtual Physics Lab</h3>
+                      <p class="card-back-desc">A real-time physics simulation lab built to visualize rigid body mechanics, gravity fields, and constraint systems. It provides students with a visual sandbox to test laws of motion. Built using Matter.js for high-performance collision response and React for modular canvas control.</p>
+                    </div>
+                    <div class="card-back-tech-pills">
+                      <span class="card-back-tech-pill">Matter.js</span>
+                      <span class="card-back-tech-pill">React</span>
+                      <span class="card-back-tech-pill">Node.js</span>
+                      <span class="card-back-tech-pill">Express</span>
+                      <span class="card-back-tech-pill">MongoDB</span>
+                      <span class="card-back-tech-pill">Canvas API</span>
+                    </div>
+                    <div class="card-back-actions">
+                      <a href="#" class="card-back-btn github" target="_blank">GitHub</a>
+                      <a href="#" class="card-back-btn demo" target="_blank">Live Demo</a>
+                    </div>
+                  </div>
+                  
+                </div>
+                
+                <!-- HOVER SCREENSHOT PREVIEW -->
+                <div class="screenshot-preview-popup" aria-hidden="true">
+                  <div class="preview-img-wrapper">
+                    <img src="/physics_lab_screenshot.png" alt="Preview" class="preview-img" />
+                  </div>
+                  <div class="preview-caption">
+                    <span class="preview-title">Virtual Physics Lab</span>
+                    <span class="preview-tag">Interactive sandbox simulator</span>
+                  </div>
+                </div>
+                
+              </div>
+              
+              <!-- Project 2: AI Recipe Generator -->
+              <div class="project-card-container" id="card-recipe-gen">
+                <div class="flip-card-inner">
+                  
+                  <!-- FRONT -->
+                  <div class="flip-card-front">
+                    <div class="card-header-group">
+                      <span class="card-category-badge">AI WIDGET</span>
+                      <h3 class="card-project-title">AI Recipe Generator</h3>
+                      <p class="card-project-desc">Generating creative culinary recipes instantly based on user-selected kitchen ingredients and dietary constraints.</p>
+                    </div>
+                    <div class="card-tech-pills">
+                      <span class="card-tech-pill">React</span>
+                      <span class="card-tech-pill">Express</span>
+                      <span class="card-tech-pill">OpenAI API</span>
+                      <span class="card-tech-pill">MongoDB</span>
+                    </div>
+                    <span class="card-flip-hint">click to flip ↻</span>
+                  </div>
+                  
+                  <!-- BACK -->
+                  <div class="flip-card-back">
+                    <button class="card-flip-back-trigger" aria-label="Flip back">✕ flip back</button>
+                    <div class="card-header-group">
+                      <h3 class="card-back-title">AI Recipe Generator</h3>
+                      <p class="card-back-desc">An intelligent recipe compiler that reduces kitchen waste by creating personalized dishes from available pantry items. It integrates OpenAI's API to construct step-by-step recipes, nutritional guidelines, and substitutions. Features MongoDB to cache queries and save popular culinary combinations.</p>
+                    </div>
+                    <div class="card-back-tech-pills">
+                      <span class="card-back-tech-pill">React</span>
+                      <span class="card-back-tech-pill">Express</span>
+                      <span class="card-back-tech-pill">OpenAI API</span>
+                      <span class="card-back-tech-pill">MongoDB</span>
+                      <span class="card-back-tech-pill">Node.js</span>
+                    </div>
+                    <div class="card-back-actions">
+                      <a href="#" class="card-back-btn github" target="_blank">GitHub</a>
+                      <a href="#" class="card-back-btn demo" target="_blank">Live Demo</a>
+                    </div>
+                  </div>
+                  
+                </div>
+                
+                <!-- HOVER SCREENSHOT PREVIEW -->
+                <div class="screenshot-preview-popup" aria-hidden="true">
+                  <div class="preview-img-wrapper">
+                    <img src="/physics_lab_screenshot.png" alt="Preview" class="preview-img" />
+                  </div>
+                  <div class="preview-caption">
+                    <span class="preview-title">AI Recipe Generator</span>
+                    <span class="preview-tag">Personalized culinary compiler</span>
+                  </div>
+                </div>
+                
+              </div>
+
+              <!-- Project 3: Twitter Clone -->
+              <div class="project-card-container" id="card-twitter-clone">
+                <div class="flip-card-inner">
+                  
+                  <!-- FRONT -->
+                  <div class="flip-card-front">
+                    <div class="card-header-group">
+                      <span class="card-category-badge">SOCIAL SYSTEM</span>
+                      <h3 class="card-project-title">Twitter Clone</h3>
+                      <p class="card-project-desc">A real-time, feature-complete microblogging system with live chat, messaging, and push notifications.</p>
+                    </div>
+                    <div class="card-tech-pills">
+                      <span class="card-tech-pill">MongoDB</span>
+                      <span class="card-tech-pill">Express</span>
+                      <span class="card-tech-pill">React</span>
+                      <span class="card-tech-pill">Node.js</span>
+                      <span class="card-tech-pill">Socket.io</span>
+                      <span class="card-tech-pill">JWT</span>
+                    </div>
+                    <span class="card-flip-hint">click to flip ↻</span>
+                  </div>
+                  
+                  <!-- BACK -->
+                  <div class="flip-card-back">
+                    <button class="card-flip-back-trigger" aria-label="Flip back">✕ flip back</button>
+                    <div class="card-header-group">
+                      <h3 class="card-back-title">Twitter Clone</h3>
+                      <p class="card-back-desc">A full-stack social networking platform delivering real-time user feed updates, post retweets, liking states, and follower counts. It integrates Socket.io for instant chat channels and JWT-based user session authentication. Optimized with MongoDB index querying for quick feeds.</p>
+                    </div>
+                    <div class="card-back-tech-pills">
+                      <span class="card-back-tech-pill">MongoDB</span>
+                      <span class="card-back-tech-pill">Express</span>
+                      <span class="card-back-tech-pill">React</span>
+                      <span class="card-back-tech-pill">Node.js</span>
+                      <span class="card-back-tech-pill">Socket.io</span>
+                      <span class="card-back-tech-pill">JWT</span>
+                    </div>
+                    <div class="card-back-actions">
+                      <a href="#" class="card-back-btn github" target="_blank">GitHub</a>
+                      <a href="#" class="card-back-btn demo" target="_blank">Live Demo</a>
+                    </div>
+                  </div>
+                  
+                </div>
+                
+                <!-- HOVER SCREENSHOT PREVIEW -->
+                <div class="screenshot-preview-popup" aria-hidden="true">
+                  <div class="preview-img-wrapper">
+                    <img src="/physics_lab_screenshot.png" alt="Preview" class="preview-img" />
+                  </div>
+                  <div class="preview-caption">
+                    <span class="preview-title">Twitter Clone</span>
+                    <span class="preview-tag">Real-time microblogging network</span>
+                  </div>
+                </div>
+                
+              </div>
+
+              <!-- Project 4: Duolingo for Indian Languages -->
+              <div class="project-card-container" id="card-duolingo-clone">
+                <div class="flip-card-inner">
+                  
+                  <!-- FRONT -->
+                  <div class="flip-card-front">
+                    <div class="card-header-group">
+                      <span class="card-category-badge">EDUCATION PORTAL</span>
+                      <h3 class="card-project-title">Duolingo for Indian Languages</h3>
+                      <p class="card-project-desc">An interactive language-learning portal teaching native Indian dialects using gamified rewards and daily streaks.</p>
+                    </div>
+                    <div class="card-tech-pills">
+                      <span class="card-tech-pill">React</span>
+                      <span class="card-tech-pill">Node.js</span>
+                      <span class="card-tech-pill">Express</span>
+                      <span class="card-tech-pill">MongoDB</span>
+                    </div>
+                    <span class="card-flip-hint">click to flip ↻</span>
+                  </div>
+                  
+                  <!-- BACK -->
+                  <div class="flip-card-back">
+                    <button class="card-flip-back-trigger" aria-label="Flip back">✕ flip back</button>
+                    <div class="card-header-group">
+                      <h3 class="card-back-title">Duolingo for Indian Languages</h3>
+                      <p class="card-back-desc">A gamified learning platform focusing on regional Indian languages. Features modular interactive translation quizzes, audio matching challenges, and streak tracking to maximize retention. Built with React for responsive UI states and Express for daily user milestones.</p>
+                    </div>
+                    <div class="card-back-tech-pills">
+                      <span class="card-back-tech-pill">React</span>
+                      <span class="card-back-tech-pill">Node.js</span>
+                      <span class="card-back-tech-pill">Express</span>
+                      <span class="card-back-tech-pill">MongoDB</span>
+                    </div>
+                    <div class="card-back-actions">
+                      <a href="#" class="card-back-btn github" target="_blank">GitHub</a>
+                      <a href="#" class="card-back-btn demo" target="_blank">Live Demo</a>
+                    </div>
+                  </div>
+                  
+                </div>
+                
+                <!-- HOVER SCREENSHOT PREVIEW -->
+                <div class="screenshot-preview-popup" aria-hidden="true">
+                  <div class="preview-img-wrapper">
+                    <img src="/physics_lab_screenshot.png" alt="Preview" class="preview-img" />
+                  </div>
+                  <div class="preview-caption">
+                    <span class="preview-title">Duolingo for Indian Languages</span>
+                    <span class="preview-tag">Gamified learning portal</span>
+                  </div>
+                </div>
+                
+              </div>
+
+              <!-- Placeholder Card: Cooking Card -->
+              <div class="cooking-card" id="card-placeholder-cooking">
+                <span class="cooking-icon" aria-hidden="true">+</span>
+                <h3 class="cooking-title">something is cooking...</h3>
+                <span class="cooking-tag">more projects dropping soon ✦</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 4: SKILLS -->
+        <section id="page-skills" class="portfolio-page">
+          <a href="#home" class="brutal-btn back-to-home-btn">← BACK TO HOME</a>
+          
+          <div class="section-title-block">
+            <h2 class="section-title">TECHNICAL SKILLS</h2>
+            <p class="section-subtitle">Abilities and technical tools.</p>
+          </div>
+          
+          <!-- Section 4A: TECHNICAL SKILLS (Two-Column Desktop Grid) -->
+          <div class="skills-container">
+            
+            <!-- Column 1: TECH ABILITIES -->
+            <div class="brutal-card skills-main">
+              <div class="card-header">TECH ABILITIES</div>
+              <div class="card-body skills-content">
+                
+                <div class="skills-section">
+                  <h3>Frontend UI/UX</h3>
+                  <p>I build clean, responsive, and interactive user interfaces. Mostly working with React and modern web tools. I enjoy making UI feel smooth and intuitive.</p>
+                </div>
+
+                <div class="skills-section">
+                  <h3>Backend & Databases</h3>
+                  <p>I work with APIs, databases, and server-side logic. Still learning and improving my system design skills. I like understanding how things work behind the scenes.</p>
+                </div>
+
+                <div class="skills-section">
+                  <h3>Problem Solving & Logic</h3>
+                  <p>I enjoy breaking down problems and finding simple solutions. Not afraid of debugging or tough logic challenges. Getting better with consistency and practice.</p>
+                </div>
+
+                <div class="skills-section">
+                  <h3>Motion & Interaction</h3>
+                  <p>I like working with animations and smooth UI transitions. GSAP and interactive effects are something I enjoy exploring to make websites feel engaging.</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Column 2: TECH STACK -->
+            <div class="brutal-card skills-cloud">
+              <div class="card-header">TECH STACK</div>
+              <div class="card-body skills-tags">
+                
+                <!-- 
+                ========================================================================
+                TEMPLATE: HOW TO ADD MORE TECH PILLS / STACK LANGUAGES
+                ========================================================================
+                To add a new language or tech pill, copy the line below and paste it:
+                
+                <span class="skill-tag">YourTechName</span>
+                -->
+
+                <span class="skill-tag t-react">React</span>
+                <span class="skill-tag t-js">JavaScript</span>
+                <span class="skill-tag t-vite">Vite</span>
+                <span class="skill-tag t-html">HTML5</span>
+                <span class="skill-tag t-css">CSS3</span>
+                <span class="skill-tag t-gsap">GSAP</span>
+                <span class="skill-tag t-spline">Spline 3D</span>
+                <span class="skill-tag t-node">Node.js</span>
+                <span class="skill-tag t-express">Express</span>
+                <span class="skill-tag t-mongo">MongoDB</span>
+                <span class="skill-tag t-firebase">Firebase</span>
+                <span class="skill-tag t-cpp">C++</span>
+                <span class="skill-tag t-git">Git &amp; GitHub</span>
+                <span class="skill-tag t-responsive">Responsive UI</span>
+                <span class="skill-tag t-apis">REST APIs</span>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- PAGE 5: EXPERIENCE -->
+        <section id="page-experience" class="portfolio-page">
+          <a href="#home" class="brutal-btn back-to-home-btn">← BACK TO HOME</a>
+          
+          <!-- Centered Full-Width Showcase -->
+          <div class="experience-container-block">
+            <div class="section-title-block">
+              <h2 class="section-title">WORK EXPERIENCE</h2>
+              <p class="section-subtitle">My professional coding journey and shipped work.</p>
+            </div>
+            
+            <div class="brutal-card experience-showcase-card" id="skills-experience-card">
+              <div class="card-header">CAREER EXPERIENCE</div>
+              <div class="card-body experience-content">
+                
+                <!-- Highly Creative Single Active Internship Experience Card -->
+                <!-- Styled like a paper notebook snippet taped into the journal -->
+                <div class="internship-notebook-card">
+                  <div class="tape-piece center-tape" aria-hidden="true"></div>
+                  
+                  <div class="internship-header">
+                    <div class="internship-title-group">
+                      <span class="internship-badge-active">ACTIVE INTERNSHIP</span>
+                      <h4 class="internship-role">Software Engineering Intern</h4>
+                      <p class="internship-company">InnovateTech Labs</p>
+                    </div>
+                    <span class="internship-timeline">JAN 2026 - PRESENT</span>
+                  </div>
+                  
+                  <div class="internship-divider"></div>
+                  
+                  <ul class="internship-log">
+                    <li>
+                      <span class="log-check">✓</span>
+                      <span class="log-text">Designed and engineered modular, high-fidelity responsive frontends using React, Vite, and custom CSS.</span>
+                    </li>
+                    <li>
+                      <span class="log-check">✓</span>
+                      <span class="log-text">Optimized MongoDB index queries and backend API endpoints, cutting dashboard latency by 40%.</span>
+                    </li>
+                    <li>
+                      <span class="log-check">✓</span>
+                      <span class="log-text">Implemented tactile drag-and-drop elements and real-time rigid body canvas physics modules.</span>
+                    </li>
+                    <li>
+                      <span class="log-check">✓</span>
+                      <span class="log-text">Collaborated closely with system architects, shipping high-impact products and building in public.</span>
+                    </li>
+                  </ul>
+                  
+                  <div class="internship-paper-footer font-handwritten">
+                    Shipped and building...
+                  </div>
+                </div>
+
+                <!-- 
+                ========================================================================
+                TEMPLATE: HOW TO ADD MORE EXPERIENCE ROLES / CAREER MILESTONES
+                ========================================================================
+                To add another experience item in the future, copy the block below and
+                paste it directly below this comment block:
+                
+                <div class="internship-notebook-card" style="margin-top: 2rem;">
+                  <div class="tape-piece center-tape" aria-hidden="true"></div>
+                  <div class="internship-header">
+                    <div class="internship-title-group">
+                      <span class="internship-badge-active" style="background-color: var(--sticky-blue);">PAST ROLE</span>
+                      <h4 class="internship-role">Role Title Here</h4>
+                      <p class="internship-company">Company Name Here</p>
+                    </div>
+                    <span class="internship-timeline">Timeline (e.g., JUN 2025 - AUG 2025)</span>
+                  </div>
+                  <div class="internship-divider"></div>
+                  <ul class="internship-log">
+                    <li>
+                      <span class="log-check">✓</span>
+                      <span class="log-text">Key achievement or responsibility description goes here.</span>
+                    </li>
+                    <li>
+                      <span class="log-check">✓</span>
+                      <span class="log-text">Another key contribution described here.</span>
+                    </li>
+                  </ul>
+                  <div class="internship-paper-footer font-handwritten">
+                    Completed.
+                  </div>
+                </div>
+                -->
+
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- PAGE 5: JOURNAL -->
+        <section id="page-journal" class="portfolio-page">
+          <a href="#home" class="brutal-btn back-to-home-btn">← BACK TO HOME</a>
+          <div class="journal-container">
+            <div class="section-title-block">
+              <h2 class="section-title">DEV JOURNAL</h2>
+              <p class="section-subtitle">Random thoughts, learning updates, and milestones recorded along the way.</p>
+            </div>
+
+            <!-- Colorful, slightly offset sticky notes grid -->
+            <div class="journal-grid">
+              
+              <div class="journal-sticky blue">
+                <span class="sticky-date">22 MAY 2026</span>
+                <p class="handwritten">Fixed a nasty bug in the auth flow today! Spent 3 hours on it, but the feeling of resolving it was amazing. Small wins!</p>
+                <span class="sticky-mood">Mood: Relieved</span>
+              </div>
+
+              <div class="journal-sticky yellow">
+                <span class="sticky-date">18 MAY 2026</span>
+                <p class="handwritten">Implemented infinite scroll and search filters in HemoLink. Makes finding donors so much smoother. UX is key!</p>
+                <span class="sticky-mood">Mood: Focused</span>
+              </div>
+
+              <div class="journal-sticky pink">
+                <span class="sticky-date">15 MAY 2026</span>
+                <p class="handwritten">Experimenting with GSAP and custom SVG filter maps. It is insane what you can do with a few lines of filter algebra in CSS!</p>
+                <span class="sticky-mood">Mood: Excited</span>
+              </div>
+
+              <div class="journal-sticky green">
+                <span class="sticky-date">10 MAY 2026</span>
+                <p class="handwritten">Learning German is surprisingly helping my coding! Recognizing language patterns, structuring grammars... consistent steps build mastery!</p>
+                <span class="sticky-mood">Mood: Consistent</span>
+              </div>
+
+              <div class="journal-sticky white">
+                <div class="paperclip-piece" aria-hidden="true"></div>
+                <span class="sticky-date">05 MAY 2026</span>
+                <p class="handwritten">Started redesigning this portfolio. I want it to feel like an actual physical journal or a developer's blueprint lab. Let's see how it goes!</p>
+                <span class="sticky-mood">Mood: Inspired</span>
+              </div>
+
+              <div class="journal-sticky peach">
+                <span class="sticky-date">01 MAY 2026</span>
+                <p class="handwritten">Working on canvas particles rigid collision engine today. Trigonometry is extremely satisfying when it translates to motion!</p>
+                <span class="sticky-mood">Mood: Hyperfocused</span>
+              </div>
+
+              <div class="journal-sticky lavender">
+                <span class="sticky-date">25 APR 2026</span>
+                <p class="handwritten">Dived deep into C++ memory management and smart pointers today. Understanding ownership and references makes C++ coding so much cleaner!</p>
+                <span class="sticky-mood">Mood: Accomplished</span>
+              </div>
+
+              <div class="journal-sticky mint">
+                <span class="sticky-date">20 APR 2026</span>
+                <p class="handwritten">Refactored the HemoLink routing engine. Optimized database index queries and slashed load times by 40%. Performance is a feature!</p>
+                <span class="sticky-mood">Mood: Productive</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 6: CONTACT -->
+        <section id="page-contact" class="portfolio-page">
+          <a href="#home" class="brutal-btn back-to-home-btn">← BACK TO HOME</a>
+          <div class="contact-container">
+            <div class="brutal-card contact-card">
+              <div class="card-header">LET'S CONNECT</div>
+              <div class="card-body contact-grid">
+                
+                <div class="contact-info-block">
+                  <h2>Let's build something amazing together!</h2>
+                  <p>I'm always open to new opportunities, collaborations, academic conversations, or just general chats about web design and creative tech.</p>
+                  
+                  <div class="contact-details">
+                    <div class="contact-item">
+                      <span class="c-icon">Email:</span>
+                      <a href="mailto:sakshidalvi20057@gmail.com">sakshidalvi20057@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                      <span class="c-icon">Linkedln:</span>
+                      <a href="https://linkedln.com/in/sakshi-dalvi" target="_blank">linkedln.com/in/sakshi-dalvi</a>
+                    </div>
+                    <div class="contact-item">
+                      <span class="c-icon">GitHub:</span>
+                      <a href="https://github.com/sakshidalvi" target="_blank">github.com/sakshidalvi</a>
+                    </div>
+                  </div>
+
+                  <div class="envelope-drawing" aria-hidden="true">
+                    <div class="envelope-back">
+                      <div class="envelope-flap"></div>
+                      <div class="letter-paper">
+                        <span class="letter-text font-handwritten">Hello Sakshi!</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Fast Brutalist Contact Form -->
+                <form class="contact-form" id="portfolio-contact-form">
+                  <div class="form-group">
+                    <label for="form-name">FULL NAME</label>
+                    <input type="text" id="form-name" required placeholder="Enter your full name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="form-email">EMAIL ADDRESS</label>
+                    <input type="email" id="form-email" required placeholder="Enter your email address" />
+                  </div>
+                  <div class="form-group">
+                    <label for="form-message">MESSAGE</label>
+                    <textarea id="form-message" rows="5" required placeholder="What do you want to build or discuss?"></textarea>
+                  </div>
+                  <button type="submit" class="brutal-btn form-submit">SEND MESSAGE <span class="arrow">→</span></button>
+                  <div id="form-feedback" class="form-feedback"></div>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Footer Bar -->
+      <footer class="portfolio-footer">
+        <div class="footer-left">
+          <span>&copy; 2026 SAKSHI DALVI. ALL RIGHTS RESERVED.</span>
+        </div>
+        <div class="footer-right">
+          <span>POWERED BY COFFEE AND CURIOSITY</span>
+        </div>
+      </footer>
+
+      <!-- Hero Pop-up Preview Modal Overlay -->
+      <div class="hero-modal-overlay" id="hero-modal-overlay" aria-hidden="true">
+        <div class="hero-modal-card" id="hero-modal-card">
+          <button class="modal-close-trigger" id="modal-close-trigger" aria-label="Close Preview">✕ close</button>
+          
+          <div class="modal-lined-paper">
+            <div class="modal-vertical-margin"></div>
+            
+            <div class="modal-content-wrapper">
+              <span class="modal-section-badge" id="modal-badge">BLUEPRINT</span>
+              <h3 class="modal-section-title font-sketch" id="modal-title">SECTION TITLE</h3>
+              
+              <div class="modal-body-text" id="modal-text">
+                Section introduction and details go here.
+              </div>
+              
+              <!-- Direct links container for more_of_me.exe -->
+              <div class="modal-social-links" id="modal-social-links" style="display: none;">
+                <a href="https://github.com/sakshidalvi" target="_blank" class="brutal-btn modal-social-btn git-btn">GITHUB</a>
+                <a href="https://linkedln.com/in/sakshi-dalvi" target="_blank" class="brutal-btn modal-social-btn link-btn">LINKEDLN</a>
+                <a href="https://x.com/sakshidalvi" target="_blank" class="brutal-btn modal-social-btn x-btn">X (TWITTER)</a>
+              </div>
+              
+              <div class="modal-actions">
+                <a href="#" class="brutal-btn primary modal-navigate-btn" id="modal-action-btn">ENTER SECTION →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Page Transition Strips Wipe Overlay -->
+      <div class="transition-wipe-container" id="transition-strips">
+        <div class="transition-strip"></div>
+        <div class="transition-strip"></div>
+        <div class="transition-strip"></div>
+        <div class="transition-strip"></div>
+        <div class="transition-strip"></div>
+        <div class="transition-strip"></div>
+        <div class="transition-strip"></div>
+        <div class="transition-strip"></div>
+      </div>
+
+    </div>
+
+    <!-- Hand-drawn SVG Distortion Filters (Wiggle effect) -->
+    <svg style="position: absolute; width: 0; height: 0;" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="hand-drawn-filter">
+          <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.5" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+        <filter id="hand-drawn-heavy-filter">
+          <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="4" result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </defs>
+    </svg>
+
+    <!-- Main Module JS -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
